@@ -1,15 +1,13 @@
-<p align="center">
-**Field-Notes** · Bilingual Publishing Starter
-</p>
+<div align="center">
 
-<p align="center">
-[Home](Home) · [Documentation](Documentation) · [Getting Started](Getting-Started) · [GitHub](https://github.com/hytek-org/Field-Notes)
-</p>
+Field-Notes
 
-<p align="center">
-Built with Next.js, React, Tailwind CSS, and Tiptap.
-</p>
+Bilingual Publishing Starter
 
-<p align="center">
-Released under the [MIT License](https://github.com/hytek-org/Field-Notes/blob/main/LICENSE).
-</p>
+Home · Documentation · Getting Started · GitHub
+
+Built with Next.js · React · Tailwind CSS · Tiptap
+
+Released under the MIT License.
+
+</div>
